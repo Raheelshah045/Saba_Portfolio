@@ -1,5 +1,5 @@
 {
-  "alias": ["saba.vercel.app"],
+  "alias": ["sabanoor.vercel.app"],
   "cleanUrls": true,
   "headers": [
     { "source": "/(.*)", "headers": [
