@@ -57,7 +57,7 @@ nav.open{display:block}nav ul{flex-direction:column}}
 .social-link:hover{transform:translateY(-3px);filter:brightness(.9)}
 .social-link svg{width:1.45rem;height:1.45rem;fill:currentColor}
 .social-link .label{display:none}
-@media(min-width:52rem){.socials{gap:.65rem;max-width:29rem}.social-link{width:auto;min-width:0;flex:1;height:2.7rem;padding:0 .55rem;border-radius:999px;display:flex;justify-content:center;gap:.45rem;font-size:.86rem;font-weight:700;box-shadow:0 4px 10px rgba(0,0,0,.1)}.social-link .label{display:inline}.social-link svg{width:1.05rem;height:1.05rem}}
+@media(min-width:52rem){.socials{gap:.65rem;max-width:29rem}.social-link{width:auto;min-width:0;flex:1;height:2.7rem;padding:0 .55rem;border-radius:999px;display:flex;justify-content:center;gap:.45rem;font-size:.86rem;font-weight:700;box-shadow:0 4px 10px rgba(0,0,0,.1)}.social-link.linkedin{order:2}.social-link.phone{order:3}.social-link .label{display:inline}.social-link svg{width:1.05rem;height:1.05rem}}
 .now{background:#fff;color:var(--ink);border-radius:24px;padding:1.6rem;position:relative}
 .now::before{content:"";position:absolute;inset:-10px -10px 10px 10px;border-radius:24px;background:var(--gold);z-index:-1}
 .hero .wrap>div:last-child{position:relative;z-index:0}
@@ -94,6 +94,7 @@ section.s{padding:4.5rem 0}
 .chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
 .chips li{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:.25rem .8rem;font-size:.88rem;font-weight:500}
 @media(min-width:52rem){.skills{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:68rem){.skills{grid-template-columns:repeat(4,1fr)}}
 
 /* project */
 .project{background:var(--pine);color:#fff;border-radius:26px;padding:2rem;display:grid;gap:1.5rem;position:relative;overflow:hidden}
@@ -106,6 +107,12 @@ section.s{padding:4.5rem 0}
 .details dt{font-weight:700;font-size:.85rem;color:var(--gold)}.details dd{margin:.1rem 0 0;font-style:italic;color:#ecd9dc}
 .project::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--gold);opacity:.22;pointer-events:none}
 .project>*{position:relative;z-index:1}
+.project-grid{display:grid;gap:1rem}
+.project-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem}
+.project-card h3{font-size:1.25rem;line-height:1.3;margin:.75rem 0 .45rem;color:var(--ink)}
+.project-card p{margin:0;color:var(--muted)}
+.project-card .badge{background:var(--mint);color:var(--pine)}
+@media(min-width:52rem){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* activities */
 .acts{display:grid;gap:1.2rem}
@@ -134,7 +141,7 @@ footer{background:var(--pine-d);color:#c9a0a8;font-size:.88rem;padding:1.5rem 0;
   <a class="logo" href="#top"><i aria-hidden="true">S</i>Saba Noor</a>
   <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
   <nav id="nav" aria-label="Main"><ul>
-    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#volunteering">Volunteering</a>
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a>
     <li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#activities">Activities</a></li><li><a href="#contact">Contact</a></li>
   </ul></nav>
 </div></header>
@@ -144,7 +151,7 @@ footer{background:var(--pine-d);color:#c9a0a8;font-size:.88rem;padding:1.5rem 0;
   <div>
     <span class="hi">Hello, I’m</span>
     <h1>Saba Noor</h1>
-    <p class="lead">BBA student at SZABIST University with hands-on branch banking experience at United Bank Limited. Interested in business, finance and delivering thoughtful customer service.</p>
+    <p class="lead">BBA student at SZABIST University with branch banking experience and a strong interest in finance, business analysis and customer service. I bring clear communication, an organised approach and a willingness to keep learning.</p>
     <div class="socials" aria-label="Contact and social links">
       <a class="social-link email" href="mailto:sabanoorahmad8@gmail.com" aria-label="Email Saba" title="Email Saba">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16A1.5 1.5 0 0 1 21.5 7v10a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 17V7A1.5 1.5 0 0 1 4 5.5Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -175,45 +182,38 @@ footer{background:var(--pine-d);color:#c9a0a8;font-size:.88rem;padding:1.5rem 0;
     <h2>About me</h2>
     <p class="sub">Business studies, practical banking experience and a focus on clear, reliable service.</p>
     <p>I’m pursuing a BBA at SZABIST University, where I’m building a foundation in management, finance and business communication.</p>
-    <p>During my Branch Services Officer role at UBL, I supported customer transactions, service requests and branch documentation. The experience helped me understand the care, accuracy and teamwork behind day-to-day banking.</p>
-    <p>I bring an organised approach, a willingness to learn and an interest in contributing to a professional team.</p>
+    <p>As a Branch Services Officer at United Bank Limited, I processed customer transactions and account service requests, supported daily branch operations, and handled banking documentation in line with bank policies.</p>
+    <p>My academic and community projects have also developed my research, analytical and coordination skills. I’m keen to apply what I’ve learned and continue growing in a professional environment.</p>
   </div>
   <div class="facts rv">
     <div class="card"><span class="dot" style="background:var(--mint)">🎓</span><div><strong>SZABIST University</strong><br><small>BBA · since September 2024</small></div></div>
     <div class="card"><span class="dot" style="background:#f4e8c8">🏦</span><div><strong>UBL Branch Services</strong><br><small>July – September 2026</small></div></div>
-    <div class="card"><span class="dot" style="background:#f2d9dc">🐾</span><div><strong>Animal care volunteer</strong><br><small>Tahira Foundation</small></div></div>
+    <div class="card"><span class="dot" style="background:#f2d9dc">🤝</span><div><strong>Community projects</strong><br><small>Career guidance &amp; community engagement</small></div></div>
   </div>
 </div></section>
 
 <section class="s tint" id="experience"><div class="wrap">
-  <h2 class="rv">Experience</h2><p class="sub rv">My work experience so far, now completed.</p>
+  <h2 class="rv">Experience</h2><p class="sub rv">Branch banking experience at United Bank Limited.</p>
   <article class="card job rv">
     <span class="badge">July 2026 – September 2026</span>
     <h3>Branch Services Officer</h3>
     <p class="org">United Bank Limited (UBL)</p>
     <ul>
-      <li>Processed customer transactions and account service requests while ensuring accuracy and compliance.</li>
-      <li>Supported daily branch operations and provided efficient customer service.</li>
-      <li>Handled banking documentation and coordinated service requests in accordance with bank policies.</li>
+      <li>Processed customer transactions and account service requests with attention to accuracy and compliance.</li>
+      <li>Supported daily branch operations and provided customer service.</li>
+      <li>Handled banking documentation and coordinated service requests in line with bank policies.</li>
     </ul>
   </article>
 </div></section>
 
-<section class="s" id="volunteering"><div class="wrap">
-  <h2 class="rv">Volunteering</h2><p class="sub rv">Community involvement beyond my studies and work.</p>
-  <article class="project rv">
-    <div>
-      <span class="badge">Tahira Foundation</span>
-      <h3>Animal care volunteer</h3>
-      <p class="when"><a href="https://www.linkedin.com/company/tahira-foundation/home/" target="_blank" rel="noopener noreferrer">Tahira Foundation</a></p>
-    </div>
-    <div class="details">
-      <dl>
-        <div><dt>My contribution</dt><dd>Supported animal care and day-to-day welfare.</dd></div>
-        <div><dt>About the organisation</dt><dd>Tahira Foundation supports people and animals in need, including through animal rescue and shelter services.</dd></div>
-      </dl>
-    </div>
-  </article>
+<section class="s" id="projects"><div class="wrap">
+  <h2 class="rv">Projects &amp; practical experience</h2><p class="sub rv">Academic research and community work from my résumé.</p>
+  <div class="project-grid">
+    <article class="project-card rv"><span class="badge">Community service project</span><h3>Career counselling volunteer</h3><p>Conducted career counselling sessions for students in Grades 8–10, introducing career options, education pathways and future planning. Guided students on choices and requirements after school.</p></article>
+    <article class="project-card rv"><span class="badge live">Academic project · In progress</span><h3>Comparative banking financial analysis</h3><p>Comparing the financial performance of UBL, Meezan Bank, Allied Bank, HBL and Faysal Bank to build practical insight into banking and finance.</p></article>
+    <article class="project-card rv"><span class="badge">Community service project</span><h3>HRM industry interview</h3><p>Interviewed the HR Manager of Brookes Pharma to learn about human resource practices and organisational HR operations.</p></article>
+    <article class="project-card rv"><span class="badge">Completed project</span><h3>Tahira &amp; Kashif Foundation</h3><p>Contributed to a community-focused project, supported assigned activities and tasks, and gained experience in teamwork, coordination and community engagement.</p></article>
+  </div>
 </div></section>
 
 <section class="s tint" id="education"><div class="wrap">
@@ -226,11 +226,12 @@ footer{background:var(--pine-d);color:#c9a0a8;font-size:.88rem;padding:1.5rem 0;
 </div></section>
 
 <section class="s" id="skills"><div class="wrap">
-  <h2 class="rv">Skills</h2><p class="sub rv">What I used at the branch and use in my studies.</p>
+  <h2 class="rv">Skills</h2><p class="sub rv">Skills developed through branch work, academic projects and collaboration.</p>
   <div class="skills">
-    <article class="card rv"><span class="dot" style="background:#f4e8c8">🏦</span><h3>Banking &amp; operations</h3><ul class="chips"><li>Branch banking operations</li><li>Transaction processing</li><li>Customer service</li><li>Documentation &amp; record keeping</li><li>Data entry &amp; accuracy</li></ul></article>
-    <article class="card rv"><span class="dot" style="background:var(--mint)">💻</span><h3>Tools</h3><ul class="chips"><li>MS Office (Word, Excel, PowerPoint)</li><li>Google Workspace</li></ul></article>
-    <article class="card rv"><span class="dot" style="background:#f2d9dc">🤝</span><h3>Working style</h3><ul class="chips"><li>Communication &amp; interpersonal skills</li><li>Teamwork &amp; collaboration</li><li>Time management &amp; organisation</li><li>Problem-solving &amp; decision-making</li></ul></article>
+    <article class="card rv"><span class="dot" style="background:#f4e8c8">🏦</span><h3>Banking &amp; operations</h3><ul class="chips"><li>Branch banking</li><li>Customer service</li><li>Transaction processing</li><li>Documentation &amp; records</li><li>Data entry &amp; accuracy</li></ul></article>
+    <article class="card rv"><span class="dot" style="background:var(--mint)">📊</span><h3>Business &amp; analysis</h3><ul class="chips"><li>Financial analysis &amp; research</li><li>Problem-solving</li><li>Decision-making</li><li>Business communication</li><li>Critical thinking</li></ul></article>
+    <article class="card rv"><span class="dot" style="background:#f2d9dc">💻</span><h3>Technical skills</h3><ul class="chips"><li>Microsoft Word</li><li>Microsoft Excel</li><li>Microsoft PowerPoint</li><li>Google Workspace</li></ul></article>
+    <article class="card rv"><span class="dot" style="background:#f4e8c8">🤝</span><h3>Professional skills</h3><ul class="chips"><li>Communication</li><li>Teamwork &amp; collaboration</li><li>Time management</li><li>Coordination &amp; task management</li></ul></article>
   </div>
 </div></section>
 
