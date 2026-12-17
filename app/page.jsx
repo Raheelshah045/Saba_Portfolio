@@ -3,7 +3,7 @@ import {ArrowUpRight,Landmark,ChartNoAxesCombined,MessagesSquare,BookOpen} from 
 import {projects} from "../lib/data";
 import {CTA} from "../components/shell";
 import Hero from "../components/hero";
-export const metadata={title:"Home",description:"Meet Saba Noor — BBA student, aspiring finance professional and communicator in Karachi."};
+export const metadata={title:"Business Student",description:"Meet Saba Noor, a Business Student at SZABIST University pursuing a BBA, with practical branch banking experience and interests in business, finance and communication."};
 export default function Home(){return <main>
 <Hero/>
 <section className="section paper" id="introduction"><div className="wrap"><div className="two"><div><small className="eyebrow">A LITTLE INTRODUCTION</small><h2>Grounded in business.<br/><em>Driven by curiosity.</em></h2></div><div><p>I’m building my path at the intersection of finance, business operations and human connection. My experience in branch banking gave me a practical view of how accuracy, trust and service shape the customer experience.</p><p>Through academic research and community initiatives, I continue to strengthen the way I analyse information, work with people and communicate ideas.</p><Link className="under" href="/about">Read my story ↗</Link></div></div></div></section>
