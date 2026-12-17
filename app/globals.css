@@ -210,11 +210,11 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.035em}
 @media(max-width:380px){.photo-hero{padding-inline:16px}.hero-copy h1{font-size:56px}.hero-actions{gap:8px}.hero-primary,.hero-secondary{min-height:46px;padding:0 13px;font-size:11px}.hero-glass{padding:17px}.hero-scroll{left:16px}.hero-location{right:16px}}
 @media(prefers-reduced-motion:reduce){.hero-backdrop,.hero-copy,.hero-glass,.hero-scroll svg{animation:none!important;transition:none!important;transform:none!important}.hero-scroll svg{animation:none!important}}
 
-/* SZABIST identity seal + BBA emphasis */
-.institution-seal{position:relative;overflow:hidden;gap:8px;padding:16px;background:rgba(255,255,255,.08);border:1px solid rgba(221,202,158,.78);box-shadow:inset 0 0 0 6px rgba(221,202,158,.08)}
-.institution-seal img{display:block;width:66%;height:auto;max-height:82px;object-fit:contain;border-radius:50%;mix-blend-mode:screen;filter:grayscale(1) brightness(0) invert(1) sepia(.22) saturate(.7)}
-.institution-seal .bba-highlight{font:800 29px/1 var(--display);letter-spacing:.08em;color:#e5d1a5;text-shadow:0 2px 12px rgba(0,0,0,.2)}
+/* SZABIST logo badge — authentic blue mark harmonised with the forest/ivory palette */
+.institution-seal{position:relative;overflow:hidden;gap:10px;padding:18px;background:rgba(255,255,255,.055);border:1px solid rgba(221,202,158,.78);box-shadow:inset 0 0 0 6px rgba(221,202,158,.07)}
+.institution-seal img{display:block;width:148px;height:92px;max-width:82%;object-fit:contain;object-position:center;background:#f7f4eb;border:1px solid rgba(221,202,158,.45);border-radius:8px;padding:7px;filter:grayscale(.72) sepia(.42) saturate(.72) hue-rotate(350deg) contrast(1.04)}
+.institution-seal .bba-highlight{display:block;font:800 31px/1 var(--display);letter-spacing:.12em;color:#ead8b2;text-shadow:0 2px 12px rgba(0,0,0,.2)}
 .institution-seal small{font-size:8px;letter-spacing:.16em;color:#e7d8b9}
 .educationfeature .institution-seal{width:190px;height:190px}
-.educationfeature .institution-seal img{max-height:78px}
-@media(max-width:720px){.educationfeature .institution-seal{width:145px;height:145px}.educationfeature .institution-seal img{max-height:55px}.institution-seal .bba-highlight{font-size:23px}}
+.educationfeature .institution-seal img{width:138px;height:82px}
+@media(max-width:720px){.educationfeature .institution-seal{width:155px;height:155px}.educationfeature .institution-seal img{width:112px;height:66px}.institution-seal .bba-highlight{font-size:24px}}
