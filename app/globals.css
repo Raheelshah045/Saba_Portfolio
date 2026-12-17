@@ -11,3 +11,75 @@
 @media(max-width:380px){.wrap,.nav,.foot{width:calc(100% - 28px)}.hero{padding-inline:14px}.hero h1{font-size:41px}.actions{align-items:flex-start;flex-direction:column}.hero-art{height:325px}.art-panel{width:86%}.art-note{right:-2px}.hero-foot{flex-direction:column;gap:7px}.projectrow{padding:15px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;background:var(--gold-pale);color:var(--forest);padding:10px 14px;font-size:12px;font-weight:700}.skip-link:focus{top:12px}
+/* Readability pass: clean typography, stronger contrast, no decorative display faces */
+:root{--sans:Arial,Helvetica,sans-serif;--display:Arial,Helvetica,sans-serif;--serif:Arial,Helvetica,sans-serif;--ink:#17251f;--muted:#4e5f56;--gold:#98713b;--gold-pale:#ead9b6}
+body{font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.72;color:#17251f}
+h1,h2,h3,h4,p,a,small,strong,b,span,li,time,button{font-family:Arial,Helvetica,sans-serif}
+.hero h1,.intro h1,.section h2,.cta h2,.art-panel h2,.story h2,.contactmain h2,.jobgrid h2,.projectrow h2,.educationfeature h2,.cards h3,.contactbox b,.contactbox h3,.note b,.edurow h3,.art-note b,.seal b,.number,.quote,.kicker,.brand>b{font-family:Arial,Helvetica,sans-serif;font-style:normal;font-weight:700;letter-spacing:-.025em}
+.hero h1,.intro h1{font-size:clamp(42px,5vw,66px);line-height:1.12;letter-spacing:-.035em}
+.hero h1 em,.intro h1 em,.deep h2 em,.section h2 em,.contactmain h2 em,.educationfeature h2 em{font-style:normal;color:#d9c49b;font-weight:700}
+.intro h1 em,.section h2 em{color:#285d49}
+.kicker{font-size:17px;font-weight:600;color:#f0dfbd}
+.eyebrow{font-size:11px;letter-spacing:.11em;font-weight:700;color:#8a6938}
+.lead{font-size:16px;line-height:1.8;color:#f4f6f3}
+.hero-art .art-top,.art-panel p,.art-note small,.art-note span,.chart-label,.hero-foot,.ticker{font-family:Arial,Helvetica,sans-serif}
+.art-panel h2{font-size:26px;line-height:1.25}
+.art-panel p{font-size:13px;line-height:1.7;color:#fff}
+.art-top{font-size:10px;color:#fff}
+.art-note small{font-size:10px;color:#72511f}
+.art-note b{font-size:18px}
+.art-note span{font-size:12px;color:#405148}
+.chart-label{font-size:9px;color:#fff}
+.hero-foot{font-size:10px;color:#fff;letter-spacing:.1em}
+.ticker{font-size:10px;letter-spacing:.09em}
+.nav nav a{font-size:13px;color:#35483f;font-weight:700}
+.brand{font-size:15px}
+.brand small{font-size:10px;letter-spacing:.1em;color:#53645b}
+.navbutton,.cta>a,.goldbtn{font-size:13px;font-weight:700}
+.under{font-size:13px}
+.social a{font-size:12px}
+.section h2,.cta h2{font-size:clamp(30px,3.5vw,44px);line-height:1.2}
+.two p,.muted,.intro>p,.story p{font-size:15px;line-height:1.85;color:#46574e}
+.cards h3{font-size:21px;font-weight:700}
+.cards p{font-size:14px;line-height:1.75;color:#46574e}
+.cards article>small,.project>small,.jobtop,.projecticon small,.projectrow .jobtop>small{font-size:11px;letter-spacing:.08em;color:#775a2d}
+.cards article>a{font-size:13px}
+.tags span,.pill{font-size:11px;color:#344b3e}
+.cta p,.foot p,.foot>span{font-size:13px;color:#d2ded7}
+.intro h1{color:#173e33}
+.story h2,.contactmain h2,.jobgrid h2,.projectrow h2,.educationfeature h2,.edurow h3{font-weight:700}
+.story p,.jobgrid li,.projectrow p,.edurow p,.contactmain>p,.contactbox p,.note p{font-size:14px;line-height:1.8;color:#46574e}
+.aside>div>small,.contactbox small,.method small,.edurow time{font-size:11px;color:#775a2d;letter-spacing:.08em}
+.aside>div>b,.profile small,.edurow b,.method b{font-size:13px;color:#263c31}
+.method b{overflow-wrap:anywhere}
+.jobgrid h3{font-size:14px;color:#354b40}
+.jobgrid .lead{font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:16px;line-height:1.7;color:#28483a}
+.note b{font-size:19px}
+.number{font-size:23px;color:#8b6937}
+.projecticon>b{font-size:30px;color:#8b6937}
+.projectrow h2{font-size:23px}
+.educationfeature p{font-size:14px;color:#fff}
+.educationfeature small{font-size:11px;letter-spacing:.08em}
+.edurow h3{font-size:19px}
+.contactmain h2{font-size:35px}
+.method small{font-size:10px}
+.method b{font-size:13px}
+.contactbox b,.contactbox h3{font-size:21px}
+.contactbox p{color:#405248}
+.contactbox.dark p{color:#e0e9e3}
+.contactbox.dark a{font-size:13px;color:#f0dfbd}
+.glass{border-color:#e1e5dc;background:#fff;box-shadow:0 8px 24px rgba(25,53,42,.055)}
+.glass:hover{border-color:#c8d2c6}
+@media(max-width:720px){
+ body{font-size:15px}
+ .hero h1{font-size:clamp(38px,9.5vw,52px);line-height:1.12}
+ .lead{font-size:15px}
+ .section h2{font-size:32px}
+ .intro h1{font-size:clamp(36px,9vw,48px)}
+ .intro>p,.two p,.muted,.story p{font-size:14px}
+ .cards p,.projectrow p,.story p,.jobgrid li,.contactmain>p,.contactbox p,.note p{font-size:14px}
+ .art-panel h2{font-size:23px}
+ .art-panel p{font-size:12px}
+ .hero-foot{font-size:9px}
+ .ticker{font-size:9px}
+}
