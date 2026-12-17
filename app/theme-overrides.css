@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Unified portfolio design system */
+:root {
+  --sans: 'Poppins', Arial, sans-serif;
+  --display: 'Manrope', 'Poppins', Arial, sans-serif;
+  --ink: #26352d;
+  --muted: #59675e;
+  --paper: #f5f4ee;
+  --cream: #fbfaf6;
+  --forest: #294638;
+  --forest-2: #3c5c49;
+  --gold: #987b4d;
+  --gold-pale: #eadbbd;
+  --line: rgba(41, 70, 56, .15);
+  --shadow: 0 18px 46px rgba(35, 53, 43, .09);
+}
+html, body { background: var(--paper); color: var(--ink); }
+body { font-family: var(--sans); }
+h1, h2, h3, h4 { font-family: var(--display); color: var(--ink); }
+p, li, small, label, input, textarea, select { font-family: var(--sans); }
+button, .navbutton, .cta > a, .goldbtn, .under, .hero-primary, .hero-secondary,
+.social a, .cards article > a, .project > small, .tags span, .pill {
+  font-family: 'Poppins', Arial, sans-serif;
+}
+.header-inner { background: rgba(245,244,238,.97); border-bottom-color: var(--line); }
+.nav nav a { color: #46584c; }
+.nav nav a:hover, .nav nav a[aria-current="page"] { color: var(--gold); }
+.navbutton, .cta > a {
+  background: var(--forest);
+  color: #fff;
+  border: 1px solid var(--forest);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  box-shadow: 0 7px 18px rgba(41,70,56,.13);
+}
+.navbutton:hover, .cta > a:hover { background: #3b5b48; color: #fff; }
+.hero-primary {
+  background: var(--forest);
+  color: #fff;
+  border: 1px solid var(--forest);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.hero-primary:hover { background: #3b5b48; }
+.hero-secondary {
+  background: rgba(251,250,246,.82);
+  color: #294638;
+  border: 1px solid rgba(41,70,56,.24);
+  border-radius: 6px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  font-size: 12px;
+  font-weight: 600;
+}
+.hero-secondary:hover { background: #fbfaf6; color: #20372a; }
+.hero-glass {
+  background: rgba(251,250,246,.82);
+  border: 1px solid rgba(255,255,255,.9);
+  box-shadow: 0 20px 48px rgba(40,45,35,.12);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 10px;
+}
+.hero-glass h2 { font-family: var(--display); color: #293a30; }
+.hero-glass h2 em { color: #8b714a; }
+.hero-glass > p { color: #4f5d53; }
+.hero-copy h1 { font-family: var(--display); }
+.hero-primary, .hero-secondary { min-height: 48px; }
+.goldbtn {
+  background: var(--gold-pale);
+  color: #294638;
+  border: 1px solid #d7c49e;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.goldbtn:hover { background: #f1e6d0; color: #20372a; }
+.section.paper { background: var(--cream); }
+.section.soft { background: #eeefe8; }
+.glass {
+  background: #fbfaf6;
+  border: 1px solid rgba(41,70,56,.13);
+  border-radius: 9px;
+  box-shadow: 0 9px 28px rgba(35,53,43,.055);
+}
+.glass:hover {
+  border-color: rgba(152,123,77,.45);
+  box-shadow: 0 16px 38px rgba(35,53,43,.1);
+}
+.cards h3 { color: #2b4034; font-family: var(--display); }
+.cards p, .two p, .muted, .intro > p, .story p { color: #536258; }
+.cards article > small, .project > small, .jobtop,
+.projectrow .jobtop > small { color: #80633b; }
+.cards article > a, .under { color: #315641; }
+.cards article > a:hover, .under:hover { color: #8a6d40; }
+.tags span, .pill {
+  background: #edf0e8;
+  border: 1px solid rgba(41,70,56,.12);
+  color: #40594a;
+  border-radius: 4px;
+}
+.cta {
+  background: #e9ede4;
+  border: 1px solid rgba(41,70,56,.13);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(35,53,43,.04);
+}
+.cta h2 { color: #294638; font-family: var(--display); }
+.cta p { color: #536258; }
+.deep, .footer { background: #203b30; }
+.deep p { color: #e0e8e1; }
+.eyebrow { color: #80633b; }
+.intro h1, .story h2, .contactmain h2, .jobgrid h2,
+.projectrow h2, .educationfeature h2 { color: #294638; font-family: var(--display); }
+.intro h1 em, .section h2 em, .contactmain h2 em { color: #55735d; }
+.aside > div, .contactbox { background: #e9ede4; border: 1px solid rgba(41,70,56,.1); border-radius: 8px; }
+.contactbox.dark { background: #294638; color: #fff; }
+.note { background: #edf0e8; border-left-color: var(--gold); }
+.educationfeature { border-radius: 10px; }
+.footer { color: #fff; }
+@media (max-width: 720px) {
+  .hero-glass { background: rgba(251,250,246,.9); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
+  .cta > a, .hero-primary, .hero-secondary { font-size: 11px; }
+}
