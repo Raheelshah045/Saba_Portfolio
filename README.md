@@ -1,20 +1,16 @@
-# Saba Noor - Portfolio
+# Saba Noor — Finance & Business Portfolio
 
-A responsive, static portfolio for Saba Noor. The site is plain HTML, CSS, and JavaScript and can be hosted directly from the project root.
+Responsive multi-page portfolio built with Next.js App Router and React.
 
-## Deploy to Vercel
+## Routes
+- / — Home
+- /about — About
+- /experience — Professional experience
+- /projects — Projects and community activities
+- /education — Education
+- /contact — Contact
 
-1. Import this repository in Vercel.
-2. Choose **Other** as the framework preset.
-3. Leave the build command and output directory empty; the site is served from the repository root.
-4. Deploy.
-
-The included `vercel.json` sets clean URLs and baseline response headers.
-
-## Local preview
-
-Open `index.html` in a browser, or serve the folder with any static file server.
-
-## Volunteer information
-
-Tahira Foundation's public profile: <https://www.linkedin.com/company/tahira-foundation/home/>. Its website describes support for both people and animals, including shelter and rescue work. Saba's entry describes only the animal-care volunteer role supplied for this portfolio; add dates and specific activities only when confirmed by Saba.
+## Development
+Run npm install, then npm run dev.
+Vercel automatically detects the Next.js framework when connected to this repository.
+Update lib/data.js when Saba confirms new information.
