@@ -1,3 +1,4 @@
+import "./projects.css";
 import {Intro,CTA} from "../../components/shell";
 import {projects,activities} from "../../lib/data";
 export const metadata={title:"Projects & Activities",description:"Explore Saba Noor's financial analysis, career counselling, HRM research and community engagement projects."};
