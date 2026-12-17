@@ -22,7 +22,6 @@ export default function Hero(){
     <div className="hero-wash" aria-hidden="true"/>
     <div className="hero-content">
       <div className="hero-copy">
-        <span className="hero-overline"><i/> FINANCE · BUSINESS · PEOPLE</span>
         <p className="hero-kicker">A thoughtful approach to business</p>
         <h1>Saba <em>Noor.</em></h1>
         <p className="hero-intro">Building a future in finance and business through practical experience, continuous learning and meaningful connections.</p>
