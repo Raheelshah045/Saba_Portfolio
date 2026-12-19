@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sabanoor.vercel.app/sitemap.xml
+Sitemap: https://saba-noor.vercel.app/sitemap.xml
