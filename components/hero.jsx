@@ -22,7 +22,7 @@ export default function Hero(){
     <div className="hero-wash" aria-hidden="true"/>
     <div className="hero-content">
       <div className="hero-copy">
-        <p className="hero-kicker">A thoughtful approach to business</p>
+        <p className="hero-kicker">BUSINESS STUDENT · BBA AT SZABIST UNIVERSITY</p>
         <h1>Saba <em>Noor.</em></h1>
         <p className="hero-intro">Building a future in finance and business through practical experience, continuous learning and meaningful connections.</p>
         <div className="hero-actions">
