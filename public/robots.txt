@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://sabanoor.vercel.app/sitemap.xml
