@@ -1,0 +1,1 @@
+.footer-links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px}.footer-links a{font-size:10px;color:#ffffffb8;transition:color .2s}.footer-links a:hover{color:#e4d3ad}@media(max-width:720px){.footer-links{justify-content:flex-start;gap:12px}.footer-links a{font-size:11px}}
