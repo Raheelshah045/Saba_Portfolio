@@ -1,5 +1,6 @@
 import "./globals.css";
 import "./theme-overrides.css";
+import "./seo-enhancements.css";
 import {Shell} from "../components/shell";
 const personSchema={"@context":"https://schema.org","@type":"Person","name":"Saba Noor","url":"https://saba-noor.vercel.app/","jobTitle":"BBA Student","description":"Saba Noor is a Bachelor of Business Administration student at SZABIST University in Karachi, with branch banking experience and academic and community projects.","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressRegion":"Sindh","addressCountry":"PK"},"affiliation":{"@type":"CollegeOrUniversity","name":"SZABIST University"},"knowsAbout":["Business administration","Branch banking","Customer service","Financial analysis","Human resource management","Career counselling","Community engagement"],"sameAs":["https://www.linkedin.com/in/saba-18774b369/"]};
 const websiteSchema={"@context":"https://schema.org","@type":"WebSite","name":"Saba Noor","url":"https://saba-noor.vercel.app/","inLanguage":"en-PK","publisher":{"@type":"Person","name":"Saba Noor","url":"https://saba-noor.vercel.app/"}};
