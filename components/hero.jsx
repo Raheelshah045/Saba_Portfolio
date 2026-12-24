@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import {useEffect,useState} from "react";
 import {ArrowDown,ArrowUpRight,ChevronLeft,ChevronRight} from "lucide-react";
@@ -8,16 +9,15 @@ const slides=["/hero/1.png","/hero/2.png","/hero/4.png"];
 export default function Hero(){
   const [active,setActive]=useState(0);
   useEffect(()=>{
-    const next=(active+1)%slides.length;
-    const preload=new window.Image();
-    preload.src=slides[next];
     const timer=window.setInterval(()=>setActive(current=>(current+1)%slides.length),6500);
     return ()=>window.clearInterval(timer);
-  },[active]);
+  },[]);
   const move=(direction)=>setActive(current=>(current+direction+slides.length)%slides.length);
   return <section className="photo-hero" aria-label="Saba Noor portfolio introduction">
     <div className="hero-backdrops" aria-hidden="true">
-      {slides.map((src,index)=><div key={src} className={`hero-backdrop ${active===index?"is-active":""}`} style={{backgroundImage:`url("${src}")`}}/>)}
+      <div className="hero-backdrop is-active">
+        <Image src={slides[active]} alt="" fill priority={active===0} quality={65} sizes="100vw" />
+      </div>
     </div>
     <div className="hero-wash" aria-hidden="true"/>
     <div className="hero-content">
