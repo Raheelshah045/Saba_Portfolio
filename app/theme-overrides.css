@@ -21,7 +21,7 @@ h1, h2, h3, h4 { font-family: var(--display); color: var(--ink); }
 p, li, small, label, input, textarea, select { font-family: var(--sans); }
 button, .navbutton, .cta > a, .goldbtn, .under, .hero-primary, .hero-secondary,
 .social a, .cards article > a, .project > small, .tags span, .pill {
-  font-family: 'Poppins', Arial, sans-serif;
+  font-family: var(--sans), Arial, sans-serif;
 }
 .header-inner { background: rgba(245,244,238,.97); border-bottom-color: var(--line); }
 .nav nav a { color: #46584c; }
