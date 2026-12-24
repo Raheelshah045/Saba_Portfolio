@@ -232,4 +232,11 @@ button, .navbutton, .cta > a, .goldbtn, .under, .hero-primary, .hero-secondary,
     margin-top: 10px;
   }
 }
-\n/* Responsive, WebP-served section photography */\n.deep{position:relative;isolation:isolate;background-image:none !important}\n.deep::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(20,39,31,.88),rgba(20,39,31,.68))}\n.deep .section-background-image{z-index:-1;object-fit:cover;object-position:center 44%}\n.educationfeature{position:relative;isolation:isolate;background-image:none !important}\n.educationfeature::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(24,39,31,.86),rgba(24,39,31,.68))}\n.educationfeature .section-background-image{z-index:-1;object-fit:cover;object-position:center 48%}\n
+
+/* Responsive, WebP-served section photography */
+.deep{position:relative;isolation:isolate;background-image:none !important}
+.deep::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(20,39,31,.88),rgba(20,39,31,.68))}
+.deep .section-background-image{z-index:-1;object-fit:cover;object-position:center 44%}
+.educationfeature{position:relative;isolation:isolate;background-image:none !important}
+.educationfeature::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(24,39,31,.86),rgba(24,39,31,.68))}
+.educationfeature .section-background-image{z-index:-1;object-fit:cover;object-position:center 48%}
