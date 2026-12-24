@@ -239,3 +239,11 @@ button, .navbutton, .cta > a, .goldbtn, .under, .hero-primary, .hero-secondary,
 .educationfeature{position:relative;isolation:isolate;background-image:none !important}
 .educationfeature::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(24,39,31,.86),rgba(24,39,31,.68))}
 .educationfeature .section-background-image{z-index:-1;object-fit:cover;object-position:center 48%}
+
+
+/* Accessibility: ensure footer text meets WCAG AA contrast on the light footer */
+.footer .brand small,
+.footer .foot p,
+.footer .foot > span {
+  color: #46534b;
+}
