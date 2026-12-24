@@ -4,7 +4,7 @@ import {ArrowUpRight,Landmark,ChartNoAxesCombined,MessagesSquare,BookOpen} from 
 import {projects} from "../lib/data";
 import {CTA} from "../components/shell";
 import Hero from "../components/hero";
-export const metadata={title:"BBA Student at SZABIST University, Karachi",description:"Explore Saba Noor’s business student portfolio: BBA at SZABIST, UBL branch-banking experience, academic research and community projects.",alternates:{canonical:"/"}};
+export const metadata={title:"Saba Noor | BBA Student at SZABIST University, Karachi",description:"Explore Saba Noor’s business student portfolio: BBA at SZABIST, UBL branch-banking experience, academic research and community projects.",alternates:{canonical:"/"}};
 export default function Home(){return <main>
 <Hero/>
 <section className="section paper" id="introduction"><div className="wrap"><div className="two"><div><small className="eyebrow">A LITTLE INTRODUCTION</small><h2>Grounded in business.<br/><em>Driven by curiosity.</em></h2></div><div><p>I’m building my path at the intersection of finance, business operations and human connection. My experience in branch banking gave me a practical view of how accuracy, trust and service shape the customer experience.</p><p>Through academic research and community initiatives, I continue to strengthen the way I analyse information, work with people and communicate ideas.</p><Link className="under" href="/about">Read my story ↗</Link></div></div></div></section>
