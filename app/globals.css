@@ -223,3 +223,34 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.035em}
 .educationfeature .institution-seal{padding:4px;}
 .educationfeature .institution-seal img{width:178px;height:178px;max-width:100%;object-fit:contain;}
 @media(max-width:720px){.educationfeature .institution-seal{width:155px;height:155px;padding:3px;}.educationfeature .institution-seal img{width:145px;height:145px;max-width:100%;}}
+
+
+/* Education seal: scale the SZABIST artwork to the actual circular badge. */
+.educationfeature .institution-seal{
+  width:160px;
+  height:160px;
+  padding:0;
+  overflow:hidden;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+}
+.educationfeature .institution-seal img{
+  display:block;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  object-fit:contain;
+  transform:scale(1.34);
+  transform-origin:center;
+}
+@media(max-width:720px){
+  .educationfeature .institution-seal{
+    width:125px;
+    height:125px;
+    padding:0;
+  }
+  .educationfeature .institution-seal img{
+    transform:scale(1.34);
+  }
+}
