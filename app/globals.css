@@ -218,3 +218,8 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.035em}
 .educationfeature .institution-seal img{width:104px;height:104px}
 .educationfeature .institution-seal .bba-highlight{font-size:18px}
 @media(max-width:720px){.institution-seal img{width:118px;height:118px}.educationfeature .institution-seal{width:155px;height:155px}.educationfeature .institution-seal img{width:82px;height:82px}.institution-seal .bba-highlight{font-size:18px}.educationfeature .institution-seal .bba-highlight{font-size:16px}}
+
+/* Make the SZABIST mark fill the circular seal proportionately */
+.educationfeature .institution-seal{padding:4px;}
+.educationfeature .institution-seal img{width:178px;height:178px;max-width:100%;object-fit:contain;}
+@media(max-width:720px){.educationfeature .institution-seal{width:155px;height:155px;padding:3px;}.educationfeature .institution-seal img{width:145px;height:145px;max-width:100%;}}
