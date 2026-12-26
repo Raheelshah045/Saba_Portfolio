@@ -32,7 +32,7 @@ export default function Hero(){
       </div>
       <aside className="hero-glass">
         <span className="glass-index">01 — 03 / THE JOURNEY</span>
-        <div className="glass-monogram">SN</div>
+        <div className="glass-monogram"><Image src="/s-logo.png" alt="Saba Noor logo" width={62} height={62} priority /></div>
         <span className="glass-rule"/>
         <h2>Curiosity for numbers.<br/><em>Respect for people.</em></h2>
         <p>BBA · SZABIST University<br/>Branch banking experience · UBL</p>
