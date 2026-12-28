@@ -6,7 +6,7 @@ import {projects,activities} from "../../lib/data";
 export const metadata={
   title:"Business, Finance & Academic Projects | Saba Noor",
   description:"Explore Saba Noor’s comparative banking research, HRM industry interview, career counselling and community initiatives in Pakistan.",
-  openGraph:{type:"website",locale:"en_PK",siteName:"Saba Noor",title:"Business, Finance & Academic Projects | Saba Noor",description:"Comparative banking research, HRM learning, career counselling and community initiatives by Saba Noor.",url:"https://saba-noor.vercel.app/projects"},
+  openGraph:{type:"website",locale:"en_PK",siteName:"Saba Noor",images:[{url:"/hero/4.png",alt:"Saba Noor portfolio"}],title:"Business, Finance & Academic Projects | Saba Noor",description:"Comparative banking research, HRM learning, career counselling and community initiatives by Saba Noor.",url:"https://saba-noor.vercel.app/projects"},
   keywords:["comparative banking analysis Pakistan","five Pakistani banks financial comparison","business student academic projects","HRM industry interview","career counselling volunteer Karachi","community engagement Karachi"],
   alternates:{canonical:"/projects"}
 };
